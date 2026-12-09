@@ -52,3 +52,17 @@ Cypress.Commands.add('geraToken', (email, senha) => {
             return response.body.user.id
         })
  })
+
+ Cypress.Commands.add('cadastrarLivro', (titulo, autor)=>{
+    cy.request({
+               method: 'POST',
+               url: 'books',
+               headers: { 'Authorization': token },
+               body: {
+                    "title": titulo,
+                    "author": autor
+               }
+          }).then(response => {
+               expect(response.status).to.be.equal(201)
+               return response.body.book.id})
+ })
