@@ -1,3 +1,10 @@
+Repositório contendo o exercício realizado. 
+
+Primeiramente é necessário ter o servidor disponível em https://github.com/EBAC-QE/hub-de-leitura-api.git rodando localmente para que os testes funcionem.
+
+Muito obrigado pela atenção. Abaixo estão as instruções seguidas para a realização da tarefa:
+
+
 # 📚 Hub de Leitura - API Teste Task
 
 Projeto de testes automatizados com Cypress para a API do Catálogo de Livros. Este projeto foi desenvolvido como exercício prático para testar uma API REST de gerenciamento de livros.
